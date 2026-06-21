@@ -17,7 +17,7 @@ header {
     align-items: center;
     padding: 15px 40px;
     background-color: grey;
-    position: relative;
+    position: sticky;
     top: 0;
     z-index: 1;
 }
@@ -203,7 +203,7 @@ header {
 }
 .skill-level {
     height: 100%;
-    background: linear-gradient(cyan);
+    background: cyan;
 }
 .skill-level.html { 
     width: 90%;
@@ -243,7 +243,7 @@ header {
 .cert-card{
     border: 2px solid lightgreen;
     padding: 30px;
-    transition: card 2s liner 0.2s;
+    transition: all 0.3s linear;
 }
 .cert-card:hover{
     transform: scale(1.1);
@@ -408,4 +408,29 @@ header {
 }
 .footer-button:hover{
     color: orange;
+}
+@media (max-width: 768px){
+
+    .home,
+    .about,
+    .cert-flex,
+    .project-flex,
+    .footer{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-image img{
+        width: 100%;
+        height: auto;
+    }
+
+    .project-card{
+        width: 100%;
+    }
+
+    input,
+    textarea{
+        width: 100% !important;
+    }
 }
